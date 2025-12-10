@@ -1,0 +1,45 @@
+/* ====== Footer Theme Colors (Same as Navbar) ====== */
+footer {
+  background: #ffffff;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Section headings (orange) */
+footer h6 {
+  color: #ff6b00;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* Footer links (blue) */
+footer a {
+  color: #2b3aa1;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+footer a:hover {
+  color: #ff6b00;
+}
+
+/* Icons (blue) */
+footer i {
+  color: #2b3aa1;
+  transition: 0.3s ease;
+}
+
+footer i:hover {
+  color: #ff6b00;
+}
+
+/* Copyright section (blue background) */
+footer .p-4 {
+  background-color: #ff6b00 !important;
+  color: white !important;
+}
+
+/* Optional: Footer spacing */
+footer .container {
+  padding-bottom: 20px;
+}
